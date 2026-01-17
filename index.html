@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./image/bookmark.png" type="image/x-icon">
+    <title>Smart Login System</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./css/index.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <h1>Smart Login System</h1>
+            
+            <div id="alertMessage"></div>
+
+            <form id="signupForm">
+                <div class="mb-3">
+                    <label for="signupName" class="form-label">Enter your name</label>
+                    <input type="text" class="form-control" id="signupName" placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label for="signupEmail" class="form-label">Enter your email</label>
+                    <input type="email" class="form-control" id="signupEmail" placeholder="Enter your email">
+                </div>
+
+                <div class="mb-3">
+                    <label for="signupPassword" class="form-label">Enter your password</label>
+                    <input type="password" class="form-control" id="signupPassword" placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="btn-signup">Sign Up</button>
+            </form>
+
+            <div class="text-center">
+                <p>You have an account? <a href="#" onclick="switchToLogin(); return false;">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
